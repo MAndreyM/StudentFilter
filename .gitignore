@@ -1,0 +1,53 @@
+# Build directories
+build/
+*/build/
+*.pro.user
+*.autosave
+
+# Compiled object files
+*.o
+*.obj
+*.ko
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Qt specific
+moc_*
+qrc_*
+ui_*
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Documentation
+dics/html/
+docs/latex/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
